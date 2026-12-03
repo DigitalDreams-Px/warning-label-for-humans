@@ -1,3 +1,5 @@
+// For the humans who read the box first, then do the thing anyway.
+// Side effects include confidence, procrastination, and sudden expertise.
 // One-liner entry for "The Most Honest Warning Label for Humans" (make.fun mini).
 // The program writes a single warning label for the box of a human being to
 // /output/entry.txt and prints it to stdout. Stdlib only, deterministic output.
